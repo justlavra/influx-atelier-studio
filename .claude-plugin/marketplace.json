@@ -9,8 +9,8 @@
       "name": "influx-atelier-studio",
       "source": {
         "source": "archive",
-        "url": "https://raw.githubusercontent.com/justlavra/influx-atelier-studio/main/releases/influx-atelier-studio-0.4.0.zip",
-        "sha256": "5bf5096bc3cfc21e727555b9ba3382841275b4144b01a0aec15137e43cfa2009"
+        "url": "https://raw.githubusercontent.com/justlavra/influx-atelier-studio/main/releases/influx-atelier-studio-0.4.1.zip",
+        "sha256": "848f6f7beac6b832f14b9a07e74db6e61c0dbff4ac4ed04af0c6f6fc58fbb5cb"
       },
       "description": "Your content studio in Claude: references, content bank, edit templates, videos."
     }
