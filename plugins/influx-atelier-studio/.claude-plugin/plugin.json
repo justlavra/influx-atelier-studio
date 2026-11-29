@@ -1,6 +1,6 @@
 {
   "name": "influx-atelier-studio",
-  "version": "0.1.0",
+  "version": "0.2.2",
   "description": "Influx Atelier Studio: your content studio in Claude. References, your content bank, edit templates and videos in your style.",
   "author": {
     "name": "Influx Atelier"
