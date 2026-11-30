@@ -1,5 +1,5 @@
 # Influx Atelier Studio
 
-Version 0.4.1, 2026-11-29.
+Version 0.4.2, 2026-11-30.
 
 Five skills: setup, content-bank, inspo, editing, studio. Add the plugin once (claude.ai: Customize > Plugins > Add > Upload plugin), then write to Claude: «установи студию» / "set up my studio".
